@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+venv/
+exam_results/
+results.json
+.gradio/
+.ipynb_checkpoints/
